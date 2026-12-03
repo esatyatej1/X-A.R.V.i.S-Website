@@ -16,6 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=block" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/showcase.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -46,6 +47,7 @@
 
   <div class="progress" id="progress"></div>
   <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-noise" aria-hidden="true"></div>
 
@@ -56,10 +58,11 @@
       <span>X-A.R.V.I.S</span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Sections">
-      <a href="#overview">Platform</a>
+      <a href="#tour">Tour</a>
+      <a href="#why">Why us</a>
+      <a href="#without">Without it</a>
       <a href="#modules">Modules</a>
       <a href="#engines">Engines</a>
-      <a href="#architecture">Architecture</a>
       <a href="#security">Security</a>
       <a href="#guides">Guides</a>
       <a href="#developers">Developers</a>
@@ -95,6 +98,7 @@
           <a class="btn primary magnetic" href="#modules"><span class="ms">explore</span>Explore all modules</a>
           <a class="btn ghost magnetic" href="#guides"><span class="ms">route</span>Find your guide</a>
         </div>
+        <div class="hero-roles reveal" aria-label="Built for every role">Built for <span class="roles" id="heroRoles"><span>SOC analysts</span></span></div>
         <div class="hero-meta reveal">
           <span><span class="ms">desktop_windows</span>Flutter desktop</span>
           <span><span class="ms">bolt</span>FastAPI + WebSockets</span>
@@ -110,39 +114,139 @@
       <div class="stats-track" id="stats"></div>
     </section>
 
+    <!-- PRODUCT TOUR -->
+    <section class="section tour-sec" id="tour">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">01 · See it in action</span>
+          <h2 class="split">Watch the platform work.</h2>
+          <p class="lead reveal">Nine everyday moments, played live: from the first alert of the morning to the board report. Pick one, or let the tour run.</p>
+        </header>
+        <div class="tour reveal">
+          <div class="tour-tabs" id="tourTabs" role="tablist" aria-label="Product tour scenes"></div>
+          <div class="tour-stage">
+            <div class="app-win" id="appWin">
+              <div class="app-bar">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span class="app-title"><svg viewBox="0 0 64 64"><use href="#mark"/></svg><b>X-A.R.V.I.S</b><em id="tourCrumb">Command Center</em></span>
+                <span class="app-search"><span class="ms">search</span>Search 155 features</span>
+                <span class="app-user"><span class="dot live"></span>LIVE</span>
+              </div>
+              <div class="app-body">
+                <nav class="app-rail" id="appRail" aria-hidden="true"></nav>
+                <div class="app-screen" id="tourScreen" aria-live="off"></div>
+              </div>
+              <div class="app-scan" aria-hidden="true"></div>
+            </div>
+            <div class="tour-cap" id="tourCap"></div>
+            <p class="tour-note">Illustrative screens with sample data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE MARQUEE -->
+    <section class="marquee-sec" aria-label="Every feature in the platform">
+      <div class="marquee-head wrap reveal">
+        <span class="kicker">155 features · one login</span>
+        <a class="mq-all" href="#modules">Browse them all <span class="ms">arrow_forward</span></a>
+      </div>
+      <div class="marquee" id="marquee"></div>
+    </section>
+
     <!-- OVERVIEW -->
     <section class="section" id="overview">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">01 · The platform</span>
+          <span class="kicker">02 · The platform</span>
           <h2 class="split">Everything a security team does, in one place.</h2>
           <p class="lead reveal">Most SOCs juggle a SIEM, a ticketing tool, a threat feed, a scanner, spreadsheets for compliance and a chat app for handovers. X-A.R.V.I.S replaces the hand-offs between them: the same incident, asset, finding and person is visible everywhere, and every action is governed by one access model.</p>
         </header>
         <div class="pillars" id="pillars"></div>
 
-        <div class="compare reveal">
-          <div class="compare-col before">
-            <h3><span class="ms">sentiment_dissatisfied</span>Without a single platform</h3>
-            <ul>
-              <li>Alerts in one tool, tickets in another, evidence in a shared drive</li>
-              <li>Compliance proven once a year with screenshots</li>
-              <li>Shift handovers in chat threads that get lost</li>
-              <li>Reports assembled by hand every week</li>
-              <li>Nobody can see the whole picture</li>
-            </ul>
-          </div>
-          <div class="compare-arrow"><span class="ms">arrow_forward</span></div>
-          <div class="compare-col after">
-            <h3><span class="ms">verified</span>With X-A.R.V.I.S</h3>
-            <ul>
-              <li>Ingest, detect, triage, investigate and respond on one screen</li>
-              <li>Controls validated continuously, evidence collected automatically</li>
-              <li>Handovers attach the open incidents for you</li>
-              <li>Reports scheduled, generated and emailed with charts</li>
-              <li>Role dashboards from L1 to CISO, from the same live data</li>
-            </ul>
-          </div>
+      </div>
+    </section>
+
+    <!-- CONVERGENCE (scroll story) -->
+    <section class="converge" id="why">
+      <div class="converge-pin">
+        <div class="converge-stage" id="convStage">
+          <div class="conv-core" id="convCore"><svg viewBox="0 0 64 64"><use href="#mark"/></svg><span>X-A.R.V.I.S</span></div>
+          <svg class="conv-lines" id="convLines" aria-hidden="true"></svg>
         </div>
+        <div class="converge-copy wrap">
+          <span class="kicker">03 · Why X-A.R.V.I.S</span>
+          <div class="conv-steps" id="convSteps">
+            <h2 class="conv-step on"><span class="conv-num" id="convCount">18</span> tools. 18 logins. 18 versions of the truth.</h2>
+            <h2 class="conv-step">Every hand-off between them loses context.</h2>
+            <h2 class="conv-step">X-A.R.V.I.S pulls them into one platform.</h2>
+            <h2 class="conv-step">One login. One access model. <span class="grad">One source of truth.</span></h2>
+          </div>
+          <div class="conv-meter"><span id="convBar"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REASONS -->
+    <section class="section reasons-sec" id="choose">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">04 · Reasons to choose it</span>
+          <h2 class="split">Why teams choose X-A.R.V.I.S.</h2>
+          <p class="lead reveal">Not another console to watch. A platform that removes consoles, closes the gaps between them and makes the whole team faster, from L1 to the board.</p>
+        </header>
+        <div class="reasons stagger" id="reasons"></div>
+      </div>
+    </section>
+
+    <!-- WITHOUT vs WITH -->
+    <section class="section without-sec" id="without">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">05 · What you're missing</span>
+          <h2 class="split">A day without it. A day with it.</h2>
+          <p class="lead reveal">The same day in a security team, played twice. Flip the switch to see what changes.</p>
+        </header>
+        <div class="day-switch reveal" role="group" aria-label="Compare a day without and with X-A.R.V.I.S">
+          <button class="ds-opt" data-mode="without" aria-pressed="true"><span class="ms">sentiment_stressed</span>Without</button>
+          <button class="ds-opt" data-mode="with" aria-pressed="false"><span class="ms">verified</span>With X-A.R.V.I.S</button>
+          <span class="ds-knob" aria-hidden="true"></span>
+        </div>
+        <div class="day" id="day" data-mode="without"></div>
+        <div class="day-score reveal" id="dayScore"></div>
+
+        <div class="gaps-head reveal">
+          <h3>Blind spots it closes</h3>
+          <p>Gaps that stay invisible until an incident or an audit finds them first.</p>
+        </div>
+        <div class="gaps stagger" id="gaps"></div>
+      </div>
+    </section>
+
+    <!-- STACK BUILDER -->
+    <section class="section stack-sec" id="stack">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">06 · Build your case</span>
+          <h2 class="split">What would it replace for you?</h2>
+          <p class="lead reveal">Tick what your team uses today. See the modules and features that take its place.</p>
+        </header>
+        <div class="stack reveal">
+          <div class="stack-tools" id="stackTools"></div>
+          <div class="stack-out" id="stackOut" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section class="section compare-sec" id="compare">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">07 · Side by side</span>
+          <h2 class="split">Point tools vs. one platform.</h2>
+          <p class="lead reveal">What it usually takes to cover each capability, and where it lives in X-A.R.V.I.S.</p>
+        </header>
+        <div class="matrix reveal" id="matrix" role="table" aria-label="Capability comparison"></div>
       </div>
     </section>
 
@@ -150,7 +254,7 @@
     <section class="section modules-sec" id="modules">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">02 · Modules</span>
+          <span class="kicker">08 · Modules</span>
           <h2 class="split">11 modules. 37 sections. 155 features.</h2>
           <p class="lead reveal">This is the app's real menu, generated from its navigation config. Pick a module to see every screen inside it, what it does and the permission that unlocks it.</p>
         </header>
@@ -180,7 +284,7 @@
     <section class="section" id="engines">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">03 · Engines</span>
+          <span class="kicker">09 · Engines</span>
           <h2 class="split">The X-engines doing the heavy lifting.</h2>
           <p class="lead reveal">Behind the screens sit named engines. Each one runs on live data, is gated by its own permissions, and reports when data is unavailable instead of inventing it.</p>
         </header>
@@ -192,7 +296,7 @@
     <section class="section lifecycle-sec" id="lifecycle">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">04 · How it works</span>
+          <span class="kicker">10 · How it works</span>
           <h2 class="split">From first signal to lesson learned.</h2>
           <p class="lead reveal">Follow one alert through the platform. Scroll to move through each stage.</p>
         </header>
@@ -212,7 +316,7 @@
     <section class="section" id="architecture">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">05 · Architecture</span>
+          <span class="kicker">11 · Architecture</span>
           <h2 class="split">Three tiers, built for real-time.</h2>
           <p class="lead reveal">A Flutter desktop client on Windows talks to a FastAPI backend in WSL2 over REST and WebSockets. PostgreSQL stores everything, with JSONB for flexible threat data. Target: under 200 ms end to end and 99.9% uptime.</p>
         </header>
@@ -241,7 +345,7 @@
       <div class="wrap two-col">
         <div>
           <header class="sec-head left">
-            <span class="kicker">06 · Security model</span>
+            <span class="kicker">12 · Security model</span>
             <h2 class="split">Zero-trust, inside the platform too.</h2>
             <p class="lead reveal">A security platform has to be the hardest thing on the network to misuse. Nothing runs before the caller is known and allowed.</p>
           </header>
@@ -264,7 +368,7 @@
         </div>
         <div>
           <header class="sec-head left">
-            <span class="kicker">07 · Endpoint agent</span>
+            <span class="kicker">13 · Endpoint agent</span>
             <h2 class="split">Eyes and hands on every machine.</h2>
             <p class="lead reveal" id="agentLede"></p>
           </header>
@@ -277,7 +381,7 @@
     <section class="section ai-sec" id="ai">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">08 · AI layer</span>
+          <span class="kicker">14 · AI layer</span>
           <h2 class="split">AI where the work happens, under governance.</h2>
           <p class="lead reveal">One provider layer serves every AI feature. Administrators choose models, cap spend and see every call.</p>
         </header>
@@ -303,7 +407,7 @@
     <section class="section" id="guides">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">09 · Guides</span>
+          <span class="kicker">15 · Guides</span>
           <h2 class="split">Start here, whoever you are.</h2>
           <p class="lead reveal">Choose your role for a five-step path through the app and the screens that matter to you.</p>
         </header>
@@ -316,7 +420,7 @@
     <section class="section dev-sec" id="developers">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">10 · Developers</span>
+          <span class="kicker">16 · Developers</span>
           <h2 class="split">Your first day on the codebase.</h2>
           <p class="lead reveal">Set it up, find your way around, follow the house rules and ship a feature end to end.</p>
         </header>
@@ -332,7 +436,7 @@
     <section class="section" id="releases">
       <div class="wrap">
         <header class="sec-head">
-          <span class="kicker">11 · Release history</span>
+          <span class="kicker">17 · Release history</span>
           <h2 class="split">264 releases in 365 days.</h2>
           <p class="lead reveal">From v1.1 in December 2025 to v26.0 in December 2026, every build ships through a checksum-verified, delta-capable update pipeline with an in-app changelog.</p>
         </header>
@@ -349,7 +453,7 @@
       <div class="wrap two-col">
         <div>
           <header class="sec-head left">
-            <span class="kicker">12 · Design system</span>
+            <span class="kicker">18 · Design system</span>
             <h2 class="split">Make it yours. Try it on this page.</h2>
             <p class="lead reveal">The app ships the same 15 colour themes you see below. Click one: this whole website switches, just like the app does.</p>
           </header>
@@ -377,7 +481,7 @@
       <div class="wrap two-col">
         <div>
           <header class="sec-head left">
-            <span class="kicker">13 · Questions</span>
+            <span class="kicker">19 · Questions</span>
             <h2 class="split">FAQ</h2>
           </header>
           <div class="faq" id="faqList"></div>
@@ -427,6 +531,7 @@
 
   <script src="js/catalog.js"></script>
   <script src="js/content.js"></script>
+  <script src="js/showcase.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

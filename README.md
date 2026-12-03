@@ -9,7 +9,14 @@ It is plain HTML, CSS and JavaScript. There is no build step, no framework and n
 | Section | What it covers |
 |---|---|
 | Hero | Animated 3D threat globe, what the platform is |
-| Platform | Why one platform, the six pillars, before / after |
+| Product tour | Nine animated app screens played live: command center, incident queue, threat intel, X-RADAR attack path, AI co-pilot, compliance, endpoint isolation, reports, team |
+| Feature marquee | All 155 features scrolling, each linking to its place in the explorer |
+| Platform | Why one platform, the six pillars |
+| Why X-A.R.V.I.S | Scroll story: 18 separate tools collapse into one platform and its 11 modules |
+| Reasons | Ten reasons teams choose it, each with its proof point |
+| Without it | The same day played twice (flip switch), a scorecard, and eight blind spots it closes |
+| Build your case | Tick the tools you use today; see the features and modules that replace them |
+| Side by side | Point tools vs. one platform, capability by capability |
 | Modules | Orbit of the 11 modules and an explorer with **every one of the 155 features**, its description and the RBAC permission that unlocks it |
 | Engines | The 12 X-engines (X-RADAR, X-INTEL, X-WAR, X-VAPT, X-HUNT, X-RCA ...) |
 | How it works | Scroll story of one alert: ingest → detect → triage → investigate → respond → learn |
@@ -55,9 +62,11 @@ This rewrites `js/catalog.js`; copy the updated `Website/` contents here. Everyt
 ```text
 ./
 ├── index.html            Page structure
+├── css/showcase.css      Styles for the showcase sections
 ├── css/style.css         Design system, layout, motion
 ├── js/catalog.js         Generated: 11 modules / 37 sections / 155 features
 ├── js/content.js         Narrative content: engines, guides, FAQ, releases ...
+├── js/showcase.js        Product tour, marquee, why / without-it sections, stack builder, matrix
 ├── js/main.js            Rendering, search, 3D globe, scroll story, animations
 ├── assets/               Logo and app icon
 ├── tools/build_catalog.py
